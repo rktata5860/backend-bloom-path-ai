@@ -1,0 +1,1 @@
+package com.bloompath.dto; import com.bloompath.enums.DocumentStatus; import java.time.Instant; public record DocumentDto(Long id,String originalFilename,String mimeType,String extension,long size,String sha256,Instant uploadDate,DocumentStatus status,String summary,String category) {}

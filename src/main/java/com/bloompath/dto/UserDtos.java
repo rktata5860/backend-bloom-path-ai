@@ -1,0 +1,1 @@
+package com.bloompath.dto; import com.bloompath.enums.Role; import jakarta.validation.constraints.*; public final class UserDtos {private UserDtos(){} public record View(Long id,String name,String email,Role role){} public record Update(@NotBlank @Size(max=100) String name){} }

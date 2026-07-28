@@ -1,0 +1,1 @@
+package com.bloompath.enums; public enum PortfolioCategory { SKILL, PROJECT, CERTIFICATE, INTERNSHIP, ACHIEVEMENT, ACADEMIC, PORTFOLIO_LINK }

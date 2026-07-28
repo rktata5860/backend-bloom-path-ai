@@ -1,0 +1,1 @@
+package com.bloompath.repository; import com.bloompath.entity.RefreshToken; import org.springframework.data.jpa.repository.JpaRepository; public interface RefreshTokenRepository extends JpaRepository<RefreshToken,String> { java.util.Optional<RefreshToken> findByTokenHashAndRevokedFalse(String tokenHash); }
