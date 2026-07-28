@@ -1,0 +1,1 @@
+package com.bloompath.repository; import com.bloompath.entity.Document; import org.springframework.data.jpa.repository.JpaRepository; public interface DocumentRepository extends JpaRepository<Document,Long> { java.util.List<Document> findByUserIdOrderByUploadDateDesc(Long userId); java.util.Optional<Document> findByIdAndUserId(Long id,Long userId); }

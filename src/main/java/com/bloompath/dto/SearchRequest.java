@@ -1,0 +1,1 @@
+package com.bloompath.dto; import com.bloompath.enums.PortfolioCategory; public record SearchRequest(String keyword,String semanticQuery,PortfolioCategory category,Integer year,String skill,String organization,Boolean latest) {}

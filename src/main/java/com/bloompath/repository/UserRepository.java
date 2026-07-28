@@ -1,0 +1,1 @@
+package com.bloompath.repository; import com.bloompath.entity.User; import org.springframework.data.jpa.repository.JpaRepository; public interface UserRepository extends JpaRepository<User,Long> { java.util.Optional<User> findByEmailIgnoreCase(String email); }

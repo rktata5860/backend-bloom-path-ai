@@ -1,0 +1,1 @@
+package com.bloompath.service; import java.util.List; public interface AiProvider { boolean available(); Analysis analyze(String text); record Analysis(String category,String summary,List<String> skills,List<String> organizations,List<String> projects,List<String> achievements,List<String> dates,List<String> universities,List<String> technologies){} }

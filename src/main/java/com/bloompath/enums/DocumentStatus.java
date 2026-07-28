@@ -1,0 +1,1 @@
+package com.bloompath.enums; public enum DocumentStatus { READY, UPLOADING, OCR, TEXT_EXTRACTION, AI_ANALYSIS, RELATIONSHIP_BUILDING, TIMELINE, COMPLETED, FAILED }
